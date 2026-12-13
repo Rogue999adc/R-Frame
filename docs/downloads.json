@@ -1,0 +1,62 @@
+{
+  "repo": "Rogue999adc/R-Frame",
+  "note": "Download catalog for the R-Frame website. 'auto' options turn on by themselves when a GitHub Release contains a file with exactly that asset name. Store options stay as set here until a store link is added.",
+  "options": [
+    {
+      "id": "win-exe", "os": "windows", "title": "Standalone Installer", "type": "Installer (EXE)", "recommended": true,
+      "asset": "R-Frame-Windows-Setup-x64.exe", "status": "auto", "arch": "x64 (64-bit Intel/AMD)",
+      "requirements": "Windows 10 (version 1809) or Windows 11, 64-bit",
+      "install": "Run the file and follow the steps. No administrator password is needed. If Windows SmartScreen says it protected your PC, choose More info, then Run anyway (the prototype is not code-signed yet).",
+      "dependencies": "None required. FFmpeg and AI models are optional and offered inside R-Frame when a feature needs them."
+    },
+    {
+      "id": "win-zip", "os": "windows", "title": "Portable Edition", "type": "ZIP (no install)",
+      "asset": "R-Frame-Windows-Portable-x64.zip", "status": "auto", "arch": "x64 (64-bit Intel/AMD)",
+      "requirements": "Windows 10 (version 1809) or Windows 11, 64-bit",
+      "install": "Extract the ZIP to any folder you can write to, then open r_frame.exe. Read README.txt for details.",
+      "dependencies": "None required. FFmpeg and AI models are optional and offered inside R-Frame."
+    },
+    {
+      "id": "win-store", "os": "windows", "title": "Microsoft Store Edition", "type": "Microsoft Store (MSIX)",
+      "asset": "", "status": "coming-soon", "store_url": "", "arch": "x64",
+      "requirements": "Windows 10 (version 1809) or Windows 11",
+      "install": "Will install and update through the Microsoft Store.",
+      "dependencies": "Updates are handled by the Microsoft Store."
+    },
+    {
+      "id": "android-play", "os": "android", "title": "Google Play Store", "type": "Google Play",
+      "asset": "", "status": "coming-soon", "store_url": "", "arch": "",
+      "requirements": "To be announced",
+      "install": "Will install and update through Google Play.",
+      "dependencies": "To be announced"
+    },
+    {
+      "id": "android-apk", "os": "android", "title": "Android Direct Download", "type": "APK",
+      "asset": "R-Frame-Android.apk", "status": "auto", "arch": "",
+      "requirements": "To be announced",
+      "install": "Instructions will be added with the first Android release.",
+      "dependencies": "To be announced"
+    },
+    {
+      "id": "linux-appimage", "os": "linux", "title": "Universal Edition", "type": "AppImage",
+      "asset": "R-Frame-Linux-x86_64.AppImage", "status": "auto", "arch": "x86_64",
+      "requirements": "To be announced",
+      "install": "Instructions will be added with the first Linux release.",
+      "dependencies": "To be announced"
+    },
+    {
+      "id": "mac-arm64", "os": "macos", "title": "macOS (Apple Silicon)", "type": "DMG",
+      "asset": "R-Frame-macOS-arm64.dmg", "status": "auto", "arch": "Apple Silicon (M-series)",
+      "requirements": "To be announced",
+      "install": "Instructions will be added with the first macOS release.",
+      "dependencies": "To be announced"
+    },
+    {
+      "id": "mac-x64", "os": "macos", "title": "macOS (Intel)", "type": "DMG",
+      "asset": "R-Frame-macOS-x64.dmg", "status": "auto", "arch": "Intel",
+      "requirements": "To be announced",
+      "install": "Instructions will be added with the first macOS release.",
+      "dependencies": "To be announced"
+    }
+  ]
+}
