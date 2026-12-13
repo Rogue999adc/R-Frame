@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="R-Frame is a desktop application for digital artwork, photo editing, animation and video editing.">
+    <title>R-Frame | Desktop Creative Software</title>
+    <link rel="icon" href="assets/favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header and Navigation -->
+    <header class="site-header" id="home">
+        <a class="site-logo" href="#home">
+            <img src="assets/logo.png" alt="R-Frame logo" width="40" height="40">
+            <span>R-Frame</span>
+        </a>
+
+        <nav class="site-nav">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#download">Download</a>
+            <a href="documents/R-Frame_User_Manual.pdf" target="_blank">User Manual</a>
+            <a href="#gallery">Gallery</a>
+            <a href="https://github.com/Rogue999adc/R-Frame">GitHub</a>
+            <a href="https://rogue999adc.github.io/">All projects</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- R-Frame Introduction -->
+        <section class="introduction" id="about">
+            <h1>Create without limitations.</h1>
+            <p class="introduction-lead">
+                Digital artwork, photo editing, animation and video editing
+                in one standalone desktop application.
+            </p>
+            <p>
+                R-Frame is a free standalone desktop application designed to combine
+                digital artwork, photo editing, animation and video editing into a single
+                creative workspace. Its goal is to provide accessible creative tools without
+                requiring users to purchase multiple applications or maintain expensive
+                subscriptions.
+            </p>
+
+            <img class="introduction-screenshot"
+                 src="assets/screenshots/video-editor-in-use.jpg"
+                 alt="The R-Frame Video Editor with a black-and-white clip on the main track, a picture-in-picture photo and a timeline marker"
+                 width="1600" height="900">
+
+            <!-- The three workspaces -->
+            <h2>Three workspaces</h2>
+            <div class="workspace-list">
+
+                <div class="workspace-item">
+                    <img src="assets/screenshots/animation-workspace.jpg"
+                         alt="The Animation workspace showing a bouncing ball drawn on three frames with onion skin turned on"
+                         width="1280" height="720">
+                    <h3>Animation</h3>
+                    <ul>
+                        <li>Brushes, shapes, curves and text</li>
+                        <li>Layers and layer masks</li>
+                        <li>Frame-by-frame animation with onion skin</li>
+                        <li>Export to PNG, GIF and MP4</li>
+                    </ul>
+                </div>
+
+                <div class="workspace-item">
+                    <img src="assets/screenshots/photo-edit-workspace.jpg"
+                         alt="The Photo Edit workspace with a Brightness adjustment applied to a photo"
+                         width="1280" height="720">
+                    <h3>Photo Edit</h3>
+                    <ul>
+                        <li>Import a picture onto the canvas</li>
+                        <li>Adjustment layers such as Brightness</li>
+                        <li>Selections, copy and paste</li>
+                        <li>The same drawing tools as Animation</li>
+                    </ul>
+                </div>
+
+                <div class="workspace-item">
+                    <img src="assets/screenshots/video-editor-workspace.jpg"
+                         alt="The Video Editor with a photo placed as a picture-in-picture in the top right corner"
+                         width="1280" height="720">
+                    <h3>Video Editor</h3>
+                    <ul>
+                        <li>Import MP4 clips and pictures</li>
+                        <li>Split, trim, remove and ripple delete</li>
+                        <li>Titles, markers, clip effects and picture-in-picture</li>
+                        <li>Save audio and export MP4 with sound</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <p class="system-note">
+                Tested on Windows 11 (64-bit). Other operating systems have not been tested yet.
+            </p>
+        </section>
+
+        <!-- Download and User Manual -->
+        <section class="download-section" id="download">
+            <h2>Download</h2>
+
+            <div class="download-buttons">
+                <!-- Pending: no packaged release exists yet.
+                     When it does, replace this <span> with:
+                     <a class="download-button" href="downloads/YOUR-FILE-NAME" download>Download R-Frame</a> -->
+                <span class="download-button download-pending">Download R-Frame (coming soon)</span>
+
+                <a class="download-button manual-button" href="documents/R-Frame_User_Manual.pdf" target="_blank">
+                    View User Manual (PDF)
+                </a>
+            </div>
+
+            <p class="download-note">
+                The first packaged release of R-Frame is still being prepared, so there is
+                nothing to download yet. The user manual (revision 2.0, 116 pages) is available now.
+            </p>
+        </section>
+
+        <!-- Gallery -->
+        <div class="gallery" id="gallery">
+
+            <!-- Image Gallery -->
+            <section class="image-gallery" id="images">
+                <h2>Artwork and Images</h2>
+                <div class="gallery-grid">
+
+                    <div class="gallery-item">
+                        <img src="gallery/images/game-night-poster.jpg"
+                             alt="A basketball scene with the words GAME NIGHT, a yellow star, a red heart and two painted lines added on top"
+                             width="1280" height="720">
+                        <h3>Game Night</h3>
+                        <p>A photo decorated with text, shapes and brush strokes on the R-Frame canvas.</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="gallery/images/photo-brightness-adjustment.jpg"
+                             alt="The same basketball photo brightened with an adjustment layer"
+                             width="1280" height="720">
+                        <h3>Brightness Adjustment</h3>
+                        <p>A photo brightened in the Photo Edit workspace.</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="gallery/images/painted-layer-mask.png"
+                             alt="A rainbow gradient with two soft strokes painted away by a layer mask"
+                             width="640" height="360">
+                        <h3>Painted Layer Mask</h3>
+                        <p>Soft brush strokes on a mask hide parts of a colourful layer.</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="gallery/images/effect-mask.png"
+                             alt="A colourful square with a grey circle in the middle where an effect is masked in"
+                             width="640" height="360">
+                        <h3>Effect Mask</h3>
+                        <p>An effect applied only inside a circular mask.</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="gallery/images/track-mattes.png"
+                             alt="Seven coloured circles, each filled through a different track matte"
+                             width="640" height="360">
+                        <h3>Track Mattes</h3>
+                        <p>One layer shown through the shapes of another.</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="gallery/images/smudge-and-blend.png"
+                             alt="A red block smudged into a blue block"
+                             width="640" height="360">
+                        <h3>Smudge and Blend</h3>
+                        <p>Two colours pulled into each other with the Smudge tool.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Animation Gallery -->
+            <section class="animation-gallery" id="animations">
+                <h2>Animations</h2>
+                <div class="gallery-grid">
+
+                    <div class="gallery-item">
+                        <img src="gallery/animations/moving-circular-reveal.gif"
+                             alt="Animated GIF: a striped circle moves across the frame, revealed by a moving mask"
+                             width="320" height="180">
+                        <h3>Moving Circular Reveal (GIF)</h3>
+                        <p>An animated mask that reveals a striped circle, exported as a GIF.</p>
+                    </div>
+
+                    <div class="gallery-item">
+                        <video controls preload="metadata" width="640" height="360"
+                               poster="gallery/animations/moving-circular-reveal-poster.jpg">
+                            <source src="gallery/animations/moving-circular-reveal.mp4" type="video/mp4">
+                            Your browser does not support video playback.
+                        </video>
+                        <h3>Moving Circular Reveal (MP4)</h3>
+                        <p>The same animation as a 3-second, 30 fps video.</p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Video Gallery -->
+            <section class="video-gallery" id="videos">
+                <h2>Videos</h2>
+                <div class="gallery-grid">
+
+                    <div class="gallery-item">
+                        <video controls preload="metadata" width="1280" height="720"
+                               poster="gallery/videos/clip-mask-trimmed-clip-poster.jpg">
+                            <source src="gallery/videos/clip-mask-trimmed-clip.mp4" type="video/mp4">
+                            Your browser does not support video playback.
+                        </video>
+                        <h3>Clip Mask on a Trimmed Clip</h3>
+                        <p>A circular clip mask slides across a trimmed test clip. Exported from the Video Editor.</p>
+                    </div>
+
+                    <!-- Placeholder: replace with a real video when one is ready -->
+                    <div class="gallery-item gallery-placeholder">
+                        <p class="placeholder-label">Placeholder</p>
+                        <h3>More videos coming soon</h3>
+                        <p>Projects edited in R-Frame will be added here.</p>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <p class="footer-name">R-Frame</p>
+        <p>Desktop software for digital artwork, photo editing, animation and video editing.</p>
+        <p>Developed by Antwan Ramseur.</p>
+        <p><a href="#home">Back to top</a> · <a href="https://rogue999adc.github.io/">All projects</a> · <a href="https://github.com/Rogue999adc/R-Frame">GitHub repository</a></p>
+    </footer>
+
+</body>
+</html>
